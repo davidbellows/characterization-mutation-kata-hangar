@@ -24,7 +24,7 @@ class GildedRoseTest {
     }
 
     @Test
-    void intro_behavioral_test() {
+    void normalise_sellIn_decreases_by_one_and_quality_decreases_by_one() {
         Item[] items = new Item[]{new Item("Paisley Pajama Pants", 5, 10)};
 
         GildedRose app = new GildedRose(items);
@@ -32,5 +32,15 @@ class GildedRoseTest {
 
         String actual = app.items[0].sellIn + ", " + app.items[0].quality;
         assertEquals("4, 9", actual);
+    }
+    @Test
+    void normalise_Aged_Brie_sellIn_decreases_by_one_and_quality_decreases_by_one() {
+        Item[] items = new Item[]{new Item("Aged Brie", 5, 10)};
+
+        GildedRose app = new GildedRose(items);
+        app.process();
+
+        String actual = app.items[0].sellIn + ", " + app.items[0].quality;
+        assertEquals("4, 11", actual);
     }
 }
