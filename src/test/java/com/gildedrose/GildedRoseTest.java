@@ -34,7 +34,7 @@ class GildedRoseTest {
         assertEquals("4, 9", actual);
     }
     @Test
-    void normalise_Aged_Brie_sellIn_decreases_by_one_and_quality_decreases_by_one() {
+    void normalise_Aged_Brie_sellIn_decreases_by_one_and_quality_increases_by_one() {
         Item[] items = new Item[]{new Item("Aged Brie", 5, 10)};
 
         GildedRose app = new GildedRose(items);
